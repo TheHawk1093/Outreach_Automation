@@ -1,3 +1,9 @@
+/**
+ * Generates a summary sheet ("Clashes Summary") listing departments with clashes,
+ * the number of companies involved in each, and the company names.
+ * Reads data from the "ORM" sheet, processes department clashes,
+ * and outputs a formatted summary sheet.
+ */
 function generateClashSummary() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   const sheet = ss.getSheetByName("ORM");  // Main sheet with data
